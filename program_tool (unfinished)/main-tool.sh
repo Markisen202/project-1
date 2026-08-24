@@ -18,23 +18,23 @@ options=("initial terminal command maker" "SDX Wiper" "Cheatsheet" "Quit")
 select opt in "${options[@]}"; do
     case $opt in
         "SDX Wiper")
-            $SCRIPT_DIR/modules/sdxwiper.sh
+            "$SCRIPT_DIR/modules/sdxwiper.sh"
             break
             ;;
             
 #example block for new programs
 #	"Program name")
-#           $SCRIPT_DIR/modules/filename.progrlanguage
+#           "$SCRIPT_DIR/modules/filename.progrlanguage"
 #           break
 #           ;;
 
 	"initial terminal command maker")
-            $SCRIPT_DIR/modules/autocommandcode.sh
+            "$SCRIPT_DIR/modules/autocommandcode.sh"
             break
             ;;
 
 	"Cheatsheet")
-            $SCRIPT_DIR/modules/cheatsheet.sh
+            "$SCRIPT_DIR/modules/cheatsheet.sh"
             break
             ;;
             
