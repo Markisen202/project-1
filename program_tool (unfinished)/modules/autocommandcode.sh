@@ -20,6 +20,9 @@ echo "==========================================="
 case "${answer,,}" in
     y|yes)
         echo "Proceeding with extraction..."
+
+        # Create the directory if it doesn't exist yet
+        mkdir -p "$OUTPUT_DIR"
         
         # Safely empty old files from the library folder before scanning
         if [ -d "$OUTPUT_DIR" ]; then
